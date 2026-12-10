@@ -4,6 +4,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=NiravRVaghasiya&color=58a6ff&style=flat)
 ![GitHub followers](https://img.shields.io/github/followers/NiravRVaghasiya?style=flat&logo=github)
+![GitHub stars](https://img.shields.io/github/stars/NiravRVaghasiya?affiliations=OWNER&style=flat&logo=github)
 [![Portfolio](https://img.shields.io/badge/Portfolio-niravvaghasiya.dev-58A6FF?style=flat&logo=google-chrome&logoColor=white)](https://niravvaghasiya.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-niravrvaghasiya-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niravrvaghasiya)
 
@@ -19,6 +20,7 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer & researcher building intelligent sys
 - 🗣️ **Also building:** a self-hostable multi-agent language tutor ([Polyglot-Swarm](https://github.com/NiravRVaghasiya/Polyglot-Swarm))
 - 🚀 **Currently deepening:** Agentic AI — LangGraph, MCP, multi-agent orchestration, evals & observability, production deployment
 - 🌍 **Off the clock:** learning Polish
+- 💼 **Open to:** AI/ML engineering roles and collaborations — [let's talk](https://niravvaghasiya.dev)
 
 ## 🛠️ Tech stack
 
@@ -40,44 +42,14 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer & researcher building intelligent sys
 
 ## ⭐ Featured projects
 
-<table>
-<tr>
-<td width="50%">
-
-[![BrainOS](https://github-readme-stats.vercel.app/api/pin/?username=NiravRVaghasiya&repo=BrainOS&theme=tokyonight&hide_border=true)](https://github.com/NiravRVaghasiya/BrainOS)
-
-</td>
-<td width="50%">
-
-[![Polyglot-Swarm](https://github-readme-stats.vercel.app/api/pin/?username=NiravRVaghasiya&repo=Polyglot-Swarm&theme=tokyonight&hide_border=true)](https://github.com/NiravRVaghasiya/Polyglot-Swarm)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-[![maths-for-ai](https://github-readme-stats.vercel.app/api/pin/?username=NiravRVaghasiya&repo=maths-for-ai&theme=tokyonight&hide_border=true)](https://github.com/NiravRVaghasiya/maths-for-ai)
-
-</td>
-<td width="50%">
-
-[![unchained](https://github-readme-stats.vercel.app/api/pin/?username=NiravRVaghasiya&repo=unchained&theme=tokyonight&hide_border=true)](https://github.com/NiravRVaghasiya/unchained)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-[![RegOps-triage-agent](https://github-readme-stats.vercel.app/api/pin/?username=NiravRVaghasiya&repo=RegOps-triage-agent&theme=tokyonight&hide_border=true)](https://github.com/NiravRVaghasiya/RegOps-triage-agent)
-
-</td>
-<td width="50%">
-
-[![ml-ai-skills](https://github-readme-stats.vercel.app/api/pin/?username=NiravRVaghasiya&repo=ml-ai-skills&theme=tokyonight&hide_border=true)](https://github.com/NiravRVaghasiya/ml-ai-skills)
-
-</td>
-</tr>
-</table>
+| Project | What it is | |
+|---|---|---|
+| [BrainOS](https://github.com/NiravRVaghasiya/BrainOS) | Neuroscience-inspired cognitive runtime — memory, retrieval, working memory, continual learning & safety for agents | ![stars](https://img.shields.io/github/stars/NiravRVaghasiya/BrainOS?style=flat) |
+| [Polyglot-Swarm](https://github.com/NiravRVaghasiya/Polyglot-Swarm) | Self-hostable multi-agent AI language tutor with per-skill modelling, FSRS reviews, voice, fully local | ![stars](https://img.shields.io/github/stars/NiravRVaghasiya/Polyglot-Swarm?style=flat) |
+| [maths-for-ai](https://github.com/NiravRVaghasiya/maths-for-ai) | 89 Jupyter notebooks: the maths you need to understand, build & research AI/ML/LLM systems | ![stars](https://img.shields.io/github/stars/NiravRVaghasiya/maths-for-ai?style=flat) |
+| [unchained](https://github.com/NiravRVaghasiya/unchained) | Single-file agentic AI framework — tools, memory, RAG, multi-agent orchestration, two dependencies | ![stars](https://img.shields.io/github/stars/NiravRVaghasiya/unchained?style=flat) |
+| [RegOps-triage-agent](https://github.com/NiravRVaghasiya/RegOps-triage-agent) | Guarded, auditable LLM workflow for regulatory-operations triage | ![stars](https://img.shields.io/github/stars/NiravRVaghasiya/RegOps-triage-agent?style=flat) |
+| [chess-analysis-engine](https://github.com/NiravRVaghasiya/chess-analysis-engine) | Chess analysis with LLM coach notes that can't contradict the engine — Stockfish evals + faithfulness harness | ![stars](https://img.shields.io/github/stars/NiravRVaghasiya/chess-analysis-engine?style=flat) |
 
 <details>
 <summary><b>📂 Browse all projects — click to expand</b></summary>
@@ -97,12 +69,12 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer & researcher building intelligent sys
 | [ml-ai-skills](https://github.com/NiravRVaghasiya/ml-ai-skills) | 38 clone-able ML & AI skill files — 25 executable workflows + 13 reference cards, installable as Claude Code plugins | Python |
 | [dsa-knowledge](https://github.com/NiravRVaghasiya/dsa-knowledge) | Interactive DSA knowledge base connecting classic algorithms to modern AI/ML/LLM systems, with in-browser Python | TypeScript |
 | [dependency-first-architect](https://github.com/NiravRVaghasiya/dependency-first-architect) | Planning skill for coding agents: dependency-ordered build plans with validation gates | Python |
+| [skill-intelligence-engine](https://github.com/NiravRVaghasiya/skill-intelligence-engine) | Python library, CLI and FastAPI service that finds, ranks and reasons over any directory of SKILL.md files | Python |
 | [Claude-Certified-Architect](https://github.com/NiravRVaghasiya/Claude-Certified-Architect) | Interactive study guide for the Claude Certified Architect certification | HTML |
 | [Claude-Developer-Foundations](https://github.com/NiravRVaghasiya/Claude-Developer-Foundations) | CCDV-F exam prep — blueprint-mapped notes, quizzes & a timed 53-question practice exam | TypeScript |
 | [NetPro](https://github.com/NiravRVaghasiya/NetPro) | Your professional network, owned by you — relationship intelligence & network analytics | TypeScript |
-| [PlaytoLearnML](https://github.com/NiravRVaghasiya/PlaytoLearnML) | — | TypeScript |
-| [skill-intelligence-engine](https://github.com/NiravRVaghasiya/skill-intelligence-engine) | — | Python |
-| [CodeBase-Manual](https://github.com/NiravRVaghasiya/CodeBase-Manual) | — | Python |
+| [PlaytoLearnML](https://github.com/NiravRVaghasiya/PlaytoLearnML) | Learn machine learning by playing it — fourteen browser games that teach real ML | TypeScript |
+| [CodeBase-Manual](https://github.com/NiravRVaghasiya/CodeBase-Manual) | Evidence-backed code intelligence for understanding, analyzing, and documenting software repositories | Python |
 | [Nirav-Profile](https://github.com/NiravRVaghasiya/Nirav-Profile) | Portfolio starter kit & prompt pack for a premium AI/ML Engineer + Researcher site | TypeScript |
 
 </details>
@@ -125,16 +97,13 @@ Working through a 60-day Agentic AI deep-dive, in this order:
 
 </details>
 
-## 📊 GitHub stats
+## 📊 Activity
 
 <div align="center">
 
-![Nirav's GitHub stats](https://github-readme-stats.vercel.app/api?username=NiravRVaghasiya&show_icons=true&theme=tokyonight&hide_border=true&count_private=false)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NiravRVaghasiya&layout=compact&theme=tokyonight&hide_border=true)
-
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=NiravRVaghasiya&theme=tokyonight&hide_border=true)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=NiravRVaghasiya&theme=react-dark&hide_border=true)
+**Languages:** Python · TypeScript · Jupyter Notebook · HTML
 
 </div>
 
@@ -148,7 +117,7 @@ Working through a 60-day Agentic AI deep-dive, in this order:
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/NiravRVaghasiya/NiravRVaghasiya/main/dist/github-snake.svg">
 </picture>
 
-*The snake is generated nightly by a GitHub Action — it appears after the first run.*
+*The snake is generated nightly by a GitHub Action.*
 
 </div>
 
