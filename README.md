@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&lines=J.A.R.V.I.S.+%2F%2F+ONLINE;Nirav+Vaghasiya+—+AI%2FML+Engineer;Building+intelligent+systems+from+the+ground+up.;All+systems+operational.)](https://github.com/NiravRVaghasiya)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&lines=J.A.R.V.I.S.+%2F%2F+ONLINE;Good+day.+I+am+at+your+service.;All+systems+operational.)](https://github.com/NiravRVaghasiya)
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -12,21 +12,21 @@
 └─────────────────────────────────────────────────┘
 ```
 
+> `J.A.R.V.I.S.: "Good day. I am the Just A Rather Very Intelligent System — personal interface for Mr. Nirav Vaghasiya. Every system of his is at your disposal. Select a protocol below."`
+
+**`> run:`** `about` · `modules` · `projects` · `database` · `learning` · `comms`
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-niravvaghasiya.dev-00D4FF?style=flat&logo=google-chrome&logoColor=white)](https://niravvaghasiya.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-niravrvaghasiya-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niravrvaghasiya)
-
-**`> run:`** [`about`](#-about-me) · [`modules`](#%EF%B8%8F-tech-stack) · [`projects`](#-featured-projects) · [`database`](#-all-projects) · [`learning`](#-what-im-deepening-now) · [`comms`](#-contact)
-
-▶ **[Launch the Jarvis Console](https://muse.ai/s/jarvis-console-live-xtxh6qxoiby2txp/ZA9KyQwe7PQyoebwySsoCVsKdxdcF13VSgSKFprvhJk)** — every system interactive
 
 </div>
 
 <details open>
-<summary><b>👋 About me — SYS.CORE</b></summary>
+<summary><b>SUBJECT PROFILE — SYS.CORE</b></summary>
 
 <br>
 
-I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the ground up — agentic AI, LLM systems, deep learning, and the memory and reasoning layers that make agents genuinely useful.
+> `J.A.R.V.I.S.: "Mr. Vaghasiya is an AI/ML engineer. He builds intelligent systems from the ground up — agentic AI, LLM systems, deep learning, and the memory and reasoning layers that make agents genuinely useful. A full dossier follows."`
 
 - 🧠 **Focus:** agentic AI · LLM apps & RAG · multi-agent systems · agent memory
 - 🔭 **Flagship work:** [BrainOS](https://github.com/NiravRVaghasiya/BrainOS) — a neuroscience-inspired cognitive runtime for AI agents
@@ -39,9 +39,11 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the
 </details>
 
 <details open>
-<summary><b>🛠️ Tech stack — SYS.MODULES</b></summary>
+<summary><b>INSTALLED MODULES — SYS.MODULES</b></summary>
 
 <br>
+
+> `J.A.R.V.I.S.: "The following modules are installed and operational."`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -57,11 +59,13 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the
 </details>
 
 <details open>
-<summary><b>⭐ Featured projects — SYS.PROJECTS</b></summary>
+<summary><b>ACTIVE PROTOCOLS — SYS.PROJECTS</b></summary>
 
 <br>
 
-| Project | What it is |
+> `J.A.R.V.I.S.: "Six protocols are running at full capacity. Shall I brief you on any of them?"`
+
+| Protocol | Function |
 |---|---|
 | [BrainOS](https://github.com/NiravRVaghasiya/BrainOS) | Neuroscience-inspired cognitive runtime — memory, retrieval, working memory, continual learning & safety for agents |
 | [Polyglot-Swarm](https://github.com/NiravRVaghasiya/Polyglot-Swarm) | Self-hostable multi-agent AI language tutor with per-skill modelling, FSRS reviews, voice, fully local |
@@ -73,11 +77,13 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the
 </details>
 
 <details>
-<summary><b>📂 All projects — SYS.DATABASE</b></summary>
+<summary><b>DATABASE — SYS.DATABASE</b></summary>
 
 <br>
 
-| Project | What it is | Stack |
+> `J.A.R.V.I.S.: "Accessing full archive. Twelve further entries on file."`
+
+| Entry | Function | Stack |
 |---|---|---|
 | [BrainOS-Context-Lab](https://github.com/NiravRVaghasiya/BrainOS-Context-Lab) | Research platform measuring whether external cognitive memory cuts context cost vs RAG & sliding window | Python |
 | [ml-curriculum-2026](https://github.com/NiravRVaghasiya/ml-curriculum-2026) | 31 in-depth guides to learn ML from scratch to hired, sequenced from 2026 job-market data | HTML |
@@ -95,11 +101,11 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the
 </details>
 
 <details>
-<summary><b>🧭 What I'm deepening now — SYS.LEARNING</b></summary>
+<summary><b>LEARNING QUEUE — SYS.LEARNING</b></summary>
 
 <br>
 
-My 60-day Agentic AI deep-dive — the curriculum I'm using to systematize agentic AI, in order:
+> `J.A.R.V.I.S.: "Mr. Vaghasiya is currently running a 60-day Agentic AI deep-dive to systematize the field. Progress is logged daily."`
 
 1. **Foundations** — Python, LLM internals, prompt engineering, structured output
 2. **LLM apps & RAG** — LangChain/LCEL, embeddings, vector search, agentic RAG, memory
@@ -113,11 +119,13 @@ My 60-day Agentic AI deep-dive — the curriculum I'm using to systematize agent
 </details>
 
 <details open>
-<summary><b>📫 Contact — SYS.COMMS</b></summary>
+<summary><b>COMMUNICATION CHANNELS — SYS.COMMS</b></summary>
 
 <br>
 
-💬 Ask me about **agentic AI, LLM systems, agent memory, or the maths behind ML** — or just say hi.
+> `J.A.R.V.I.S.: "You may reach Mr. Vaghasiya through any of the following channels. He does answer."`
+
+💬 Ask about **agentic AI, LLM systems, agent memory, or the maths behind ML** — or just say hi.
 
 [![Email](https://img.shields.io/badge/Email-nirav.r.vaghasiya@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nirav.r.vaghasiya@gmail.com)
 [![Portfolio](https://img.shields.io/badge/🌐_niravvaghasiya.dev-00D4FF?style=for-the-badge)](https://niravvaghasiya.dev)
@@ -128,7 +136,7 @@ My 60-day Agentic AI deep-dive — the curriculum I'm using to systematize agent
 <div align="center">
 
 ```
-J.A.R.V.I.S. // All systems operational. Awaiting your command, sir.
+J.A.R.V.I.S.: "All systems operational. It has been a pleasure, sir."
 ```
 
 </div>
