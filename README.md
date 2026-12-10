@@ -1,13 +1,28 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+intelligent+systems+from+the+ground+up.;Agentic+AI+%7C+LLM+Systems+%7C+Deep+Learning;Memory%2C+reasoning+%26+agents+that+learn)](https://github.com/NiravRVaghasiya)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&lines=J.A.R.V.I.S.+%2F%2F+ONLINE;Nirav+Vaghasiya+—+AI%2FML+Engineer;Building+intelligent+systems+from+the+ground+up.;All+systems+operational.)](https://github.com/NiravRVaghasiya)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-niravvaghasiya.dev-58A6FF?style=flat&logo=google-chrome&logoColor=white)](https://niravvaghasiya.dev)
+```
+┌─────────────────────────────────────────────────┐
+│  J.A.R.V.I.S.  ·  N. VAGHASIYA SYSTEMS          │
+│  CORE ............ ● ONLINE                     │
+│  MEMORY .......... ● ONLINE                     │
+│  PROJECTS ........ 18 ACTIVE                    │
+│  UPLINK .......... ● SECURE                     │
+└─────────────────────────────────────────────────┘
+```
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-niravvaghasiya.dev-00D4FF?style=flat&logo=google-chrome&logoColor=white)](https://niravvaghasiya.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-niravrvaghasiya-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niravrvaghasiya)
+
+**`> run:`** [`about`](#-about-me) · [`modules`](#%EF%B8%8F-tech-stack) · [`projects`](#-featured-projects) · [`database`](#-all-projects) · [`learning`](#-what-im-deepening-now) · [`comms`](#-contact)
 
 </div>
 
-## 👋 About me
+<details open>
+<summary><b>👋 About me — SYS.CORE</b></summary>
+
+<br>
 
 I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the ground up — agentic AI, LLM systems, deep learning, and the memory and reasoning layers that make agents genuinely useful.
 
@@ -19,7 +34,12 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the
 - 🌍 **Off the clock:** learning Polish
 - 💼 **Open to:** AI/ML engineering roles and collaborations — [let's talk](mailto:nirav.r.vaghasiya@gmail.com)
 
-## 🛠️ Tech stack
+</details>
+
+<details open>
+<summary><b>🛠️ Tech stack — SYS.MODULES</b></summary>
+
+<br>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -32,7 +52,12 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
-## ⭐ Featured projects
+</details>
+
+<details open>
+<summary><b>⭐ Featured projects — SYS.PROJECTS</b></summary>
+
+<br>
 
 | Project | What it is |
 |---|---|
@@ -43,8 +68,10 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the
 | [chess-analysis-engine](https://github.com/NiravRVaghasiya/chess-analysis-engine) | Chess analysis with LLM coach notes that can't contradict the engine — Stockfish evals + faithfulness harness |
 | [RegOps-triage-agent](https://github.com/NiravRVaghasiya/RegOps-triage-agent) | Guarded, auditable LLM workflow for regulatory-operations triage |
 
+</details>
+
 <details>
-<summary><b>📂 All projects</b></summary>
+<summary><b>📂 All projects — SYS.DATABASE</b></summary>
 
 <br>
 
@@ -66,7 +93,7 @@ I'm **Nirav Vaghasiya**, an AI/ML engineer building intelligent systems from the
 </details>
 
 <details>
-<summary><b>🧭 What I'm deepening now</b></summary>
+<summary><b>🧭 What I'm deepening now — SYS.LEARNING</b></summary>
 
 <br>
 
@@ -83,10 +110,23 @@ My 60-day Agentic AI deep-dive — the curriculum I'm using to systematize agent
 
 </details>
 
-## 📫 Contact
+<details open>
+<summary><b>📫 Contact — SYS.COMMS</b></summary>
+
+<br>
 
 💬 Ask me about **agentic AI, LLM systems, agent memory, or the maths behind ML** — or just say hi.
 
 [![Email](https://img.shields.io/badge/Email-nirav.r.vaghasiya@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nirav.r.vaghasiya@gmail.com)
-[![Portfolio](https://img.shields.io/badge/🌐_niravvaghasiya.dev-58A6FF?style=for-the-badge)](https://niravvaghasiya.dev)
+[![Portfolio](https://img.shields.io/badge/🌐_niravvaghasiya.dev-00D4FF?style=for-the-badge)](https://niravvaghasiya.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niravrvaghasiya)
+
+</details>
+
+<div align="center">
+
+```
+J.A.R.V.I.S. // All systems operational. Awaiting your command, sir.
+```
+
+</div>
