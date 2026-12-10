@@ -187,10 +187,10 @@ pie title Repositories by primary language
 ![Azure AI Fundamentals](https://img.shields.io/badge/Azure_AI_Fundamentals-Nov_2025-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AWS ML Engineer Associate](https://img.shields.io/badge/AWS_ML_Engineer_Associate-Nov_2025-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure Fundamentals](https://img.shields.io/badge/Azure_Fundamentals-Oct_2025-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![MLOps](https://img.shields.io/badge/MLOps-DeepLearning_AI-Oct_2024-FF6B6B?style=for-the-badge)
-![Practical Deep Learning](https://img.shields.io/badge/Practical_Deep_Learning-fast_ai-Oct_2024-FFD21E?style=for-the-badge)
-![Neural Networks and Deep Learning](https://img.shields.io/badge/Neural_Networks_and_Deep_Learning-DeepLearning_AI-Aug_2024-FF6B6B?style=for-the-badge)
-![Machine Learning Specialization](https://img.shields.io/badge/ML_Specialization-Stanford-Oct_2022-8C1515?style=for-the-badge)
+![MLOps](https://img.shields.io/badge/MLOps-DeepLearning_AI_Oct_2024-FF6B6B?style=for-the-badge)
+![Practical Deep Learning](https://img.shields.io/badge/Practical_Deep_Learning-fast_ai_Oct_2024-FFD21E?style=for-the-badge)
+![Neural Networks and Deep Learning](https://img.shields.io/badge/Neural_Networks_and_Deep_Learning-DeepLearning_AI_Aug_2024-FF6B6B?style=for-the-badge)
+![Machine Learning Specialization](https://img.shields.io/badge/ML_Specialization-Stanford_Oct_2022-8C1515?style=for-the-badge)
 
 📜 [Full certification record](https://www.linkedin.com/in/niravrvaghasiya/details/certifications/)
 
