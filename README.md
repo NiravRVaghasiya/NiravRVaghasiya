@@ -17,6 +17,8 @@
 
 **`> run:`** [`about`](#-about-me) · [`modules`](#%EF%B8%8F-tech-stack) · [`projects`](#-featured-projects) · [`database`](#-all-projects) · [`learning`](#-what-im-deepening-now) · [`comms`](#-contact)
 
+▶ **[Launch the Jarvis Console](https://muse.ai/s/jarvis-console-live-xtxh6qxoiby2txp/ZA9KyQwe7PQyoebwySsoCVsKdxdcF13VSgSKFprvhJk)** — every system interactive
+
 </div>
 
 <details open>
