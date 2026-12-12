@@ -177,6 +177,19 @@ pie title Repositories by primary language
 </details>
 
 <details>
+<summary><b>CREDENTIALS — SYS.CERTS</b></summary>
+
+<br>
+
+> `J.A.R.V.I.S.: "Verified credentials on file. Three, and only three."`
+
+![AWS AI Practitioner](https://img.shields.io/badge/AWS_AI_Practitioner-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Claude Certified Architect - Professional](https://img.shields.io/badge/Claude_Certified_Architect-Professional-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Certified Developer - Foundations](https://img.shields.io/badge/Claude_Certified_Developer-Foundations-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
+</details>
+
+<details>
 <summary><b>LEARNING QUEUE — SYS.LEARNING</b></summary>
 
 <br>
